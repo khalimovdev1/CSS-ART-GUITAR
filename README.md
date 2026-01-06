@@ -10,5 +10,8 @@ No images, no SVG, no canvas.
 🎯 Purpose
 CSS practice project to improve layout and positioning skills.
 
+##Live demo
+https://khalimovdev1.github.io/CSS-ART-GUITAR/
+
 👤 Author
 KHALIMOV | DEV
